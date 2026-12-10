@@ -11,7 +11,7 @@ public class Cellulare {
 		tastierino = input;
 	}
 	
-	public void avvio() {
+	public void menu() {
 		
 		System.out.println("Benvenuto nel menù di selezione del tuo cellulare. Utilizza il tastierino numerico, per poter navigare nel menù e scegliere un'operazione da compiere, digitando il numero corrispondente all'azione desiderata:");
 		System.out.println();
@@ -57,7 +57,7 @@ public class Cellulare {
 		int importo;		
 		do {
 					
-			System.out.println("Importo da ricaricare? [5€ | 10€ | 25€]: ");
+			System.out.println("Importo da ricaricare? [5 | 10 | 25]: ");
 			importo = tastierino.nextInt();
 					
 			switch(importo) {
@@ -178,7 +178,7 @@ public class Cellulare {
 	
 	public void spegni() {
 		System.out.println("Spegnimento...");
-		//System.exit(0);
+		System.exit(0);
 	}
 	
 }

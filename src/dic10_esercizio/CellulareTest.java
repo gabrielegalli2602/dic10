@@ -10,10 +10,9 @@ public class CellulareTest {
 		Cellulare mioCellulare = new Cellulare(input);
 		int opzione;
 		
-		mioCellulare.avvio();
-		
 		do {
 			
+			mioCellulare.menu();
 			System.out.println();
 			System.out.println("Operazione da effettuare: ");
 			opzione = input.nextInt();

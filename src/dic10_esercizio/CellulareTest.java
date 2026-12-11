@@ -40,6 +40,7 @@ public class CellulareTest {
 			case 7:
 				input.close();
 				mioCellulare.spegni();
+				System.exit(0);
 				break;
 			default:
 				System.out.println("Operazione digitata inesistente. Per favore inserire un'opzione valida");

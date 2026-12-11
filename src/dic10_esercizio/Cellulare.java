@@ -116,30 +116,24 @@ public class Cellulare {
 		
 		if (creditoDisponibile>0 && tariffa>0) {
 			System.out.println("Chi stai cercando di contattare? Inserire numero di telefono: ");
-			long telefono;
+			String telefono = tastierino.next();
 			
-			do {
+			while(telefono.length()!=10) {
 				
-				telefono = tastierino.nextLong();
+				System.out.println("Numero di telefono inserito inesistente. Ritentare: ");	
+				telefono = tastierino.next();				
 				
-				if (telefono<=0) {
-					System.out.println("Numero di telefono inserito inesistente. Ritentare: ");			
-				}
-				
-			}	while(telefono<=0);
+			}
 			
 			System.out.println("Per quanti minuti intendete chiacchierare con il destinatario? : ");
-			int minuti;
+			int minuti = tastierino.nextInt();
 			
-			do {
+			while(minuti<=0){
 				
+				System.out.println("Numero di minuti inserito non valido. Ritentare: ");
 				minuti = tastierino.nextInt();
 				
-				if (minuti<=0) {
-					System.out.println("Numero di minuti inserito non valido. Ritentare: ");			
-				}
-				
-			}	while(minuti<=0);
+			}
 			
 			creditoDisponibile = creditoDisponibile - (tariffa*minuti/100.0);
 			
@@ -178,7 +172,6 @@ public class Cellulare {
 	
 	public void spegni() {
 		System.out.println("Spegnimento...");
-		System.exit(0);
 	}
 	
 }

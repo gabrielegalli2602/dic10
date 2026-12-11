@@ -108,6 +108,13 @@ public class Cellulare {
 		System.out.println("Tariffa da impostare? [centesimi al minuto]: ");
 		tariffa = tastierino.nextInt();
 		
+		while(tariffa<=0){
+			
+			System.out.println("Tariffa inserita non valido. Ritentare: ");
+			tariffa = tastierino.nextInt();
+			
+		}
+		
 		System.out.println("Tariffa impostata con successo. Tariffa: "+tariffa+" centesimi/minuto");
 		
 	}
@@ -171,7 +178,7 @@ public class Cellulare {
 	}
 	
 	public void spegni() {
-		System.out.println("Spegnimento...");
+		System.out.println("Cellulare spento");
 	}
 	
 }
